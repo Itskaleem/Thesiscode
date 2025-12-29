@@ -2,20 +2,22 @@
 data/
 .vscode/
 doc_exp/
+logs/
 
 # Ignore specific file types
 *.zip
 *.png
 *.jpg
 *.txt
-*.py
 
-# Ignore any zip, png, jpg, txt, and py files in the current directory (root level only)
+# Ignore any zip, png, jpg, and txt files in the current directory (root level only)
 /*.zip
 /*.png
 /*.jpg
 /*.txt
-/*.py
+
+# Environment files
+.env
 
 # If you want to explicitly track a specific file or folder within these directories, use:
 # !example-file.txt
